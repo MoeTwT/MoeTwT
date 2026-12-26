@@ -1,13 +1,20 @@
-<img src="./assets/rooftop.png" width="100%" alt="MoeTwT · 暮色中的屋顶上，一只猫戴着 MoeMask 的星星面具">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/moonlight.png">
+  <img src="./assets/sunrise.png" width="100%" alt="MoeTwT 的像素海港，帆船驶过 LeanHarbor 灯塔，戴着 MoeMask 的小猫坐在码头上">
+</picture>
 
 <h3 align="center">嗨，我是 MoeTwT 👋</h3>
 
-<p align="center">我用 JavaScript 写浏览器扩展。<br>最近在研究网站是怎么认出你的。</p>
+<p align="center">我把两个项目画进了这座小港口。</p>
 
-## <img src="./assets/moemask.png" width="26" alt=""> [MoeMask](https://github.com/MoeTwT/MoeMask)
+## <img src="./assets/beacon.png" width="30" alt=""> [LeanHarbor](https://github.com/MoeTwT/LeanHarbor)
 
-小猫只有一副面具，浏览器可以有很多副。
+**在 NAS 上自动验证 Lean 4 证明。** 监控的分支有新提交时，LeanHarbor 会自动拉取代码、构建项目并检查证明。面板里可以查看验证历史和报错位置。
 
-MoeMask 是一款适用于 Chrome 和 Firefox 的隐私扩展。你可以为不同网站分别设置时区、语言和屏幕尺寸，再用内置工具检查网页实际读到了什么。所有配置都留在本机。
+[群晖安装](https://github.com/MoeTwT/LeanHarbor/blob/main/README.zh-CN.md) · [接入 Codex](https://github.com/MoeTwT/LeanHarbor/blob/main/docs/CODEX.md) · [最新版本](https://github.com/MoeTwT/LeanHarbor/releases/latest)
 
-[下载安装包](https://github.com/MoeTwT/MoeMask/releases/latest)  ·  [安装指南](https://github.com/MoeTwT/MoeMask#安装)  ·  [反馈问题](https://github.com/MoeTwT/MoeMask/issues)
+## <img src="./assets/mask.png" width="30" alt=""> [MoeMask](https://github.com/MoeTwT/MoeMask)
+
+**让浏览器按网站切换面具。** 在 Chrome 或 Firefox 里为不同网站设置时区、语言和屏幕尺寸，再用内置工具检查网页能读到什么。配置保存在本机。
+
+[下载扩展](https://github.com/MoeTwT/MoeMask/releases/latest) · [安装指南](https://github.com/MoeTwT/MoeMask/blob/main/README.zh-CN.md#安装) · [反馈问题](https://github.com/MoeTwT/MoeMask/issues)
